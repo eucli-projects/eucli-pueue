@@ -15,6 +15,10 @@ perf.data
 
 /utils/completions
 
+# Local isolated pueue config and runtime data (rendered on branch open)
+launch/pueue.local.yml
+launch/.runtime/
+
 # OS generated files #
 ######################
 .DS_Store

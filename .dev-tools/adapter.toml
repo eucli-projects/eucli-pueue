@@ -1,3 +1,7 @@
 # 适配器清单（契约 4）：声明开分支时 eucli-cf 在新工作树里改写哪些文件。
-# eucli-pueue 开分支时不需要改写任何文件。
+# 开分支时由 pueue 配置模板生成本分支专用的隔离配置文件（端口与工作树内的数据、证书、密钥目录）。
 contract = 4
+
+[[render]]
+template = "launch/pueue.example.yml"
+target   = "launch/pueue.local.yml"

@@ -1,0 +1,13 @@
+# Pueue 本地隔离配置示例（进 git）。
+# 开分支时由 eucli-cf 渲染为 launch/pueue.local.yml（被 git 忽略）。
+# 手工使用时请复制为 launch/pueue.local.yml，并将 {{port.pueue}} 替换为实际端口号。
+shared:
+  host: "127.0.0.1"
+  port: "{{port.pueue}}"
+  pueue_directory: "launch/.runtime"
+  runtime_directory: "launch/.runtime"
+  pid_path: "launch/.runtime/pueue.pid"
+  daemon_cert: "launch/.runtime/certs/daemon.cert"
+  daemon_key: "launch/.runtime/certs/daemon.key"
+  shared_secret_path: "launch/.runtime/shared_secret"
+  alias_file: "launch/.runtime/pueue_aliases.yml"
