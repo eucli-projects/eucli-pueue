@@ -1,3 +1,5 @@
+> 归属：[文档总索引](README.md)
+
 # Cross compilation
 
 Compilation and testing for other architectures is rather easy with `cross`.

@@ -1,3 +1,5 @@
+> 归属：[仓库总入口](../README.md)
+
 # Pueue
 
 These are the internal library files that **shouldn't** be used by anything but `pueue` itself.

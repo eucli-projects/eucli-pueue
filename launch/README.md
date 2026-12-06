@@ -1,3 +1,5 @@
+> 归属：[仓库总入口](../README.md)
+
 # launch：本地隔离配置
 
 让多个分支或本机上的多份 `pueued` / `pueue` 实例同时运行、互不冲突，同时保持上游 Rust 源码零改动。
@@ -18,3 +20,5 @@ pueue -c launch/pueue.local.yml status
 ```
 
 正式发版只打包二进制文件，不会包含 `launch/pueue.local.yml` 或 `launch/.runtime/`。
+
+<!-- edm-dep: launch/pueue.example.yml @ cd2ec2487981 -->

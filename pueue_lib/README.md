@@ -1,3 +1,5 @@
+> 归属：[仓库总入口](../README.md)
+
 # Pueue-lib
 
 [![Test Build](https://github.com/Nukesor/pueue/actions/workflows/test.yml/badge.svg)](https://github.com/Nukesor/pueue/actions/workflows/test.yml)
@@ -15,7 +17,7 @@ It contains everything you need to communicate with the daemon:
 - `async` and `blocking` Network code. Everything you need to communicate with the daemon.
   - [Request] and [Response] message types.
   - [`network::send_request`] and [`network::receive_response`] helper functions.
-- A reference [`Client`](Client) implementation. This is available with the `client` feature.
+- A reference `Client` implementation. This is available with the `client` feature.
   The client also implements [`Client::send_request`] and [`Client::receive_response`].
 
 It also contains helper functions to read local logs.

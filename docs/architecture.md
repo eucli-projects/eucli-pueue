@@ -1,3 +1,5 @@
+> 归属：[文档总索引](README.md)
+
 # Architecture Guide
 
 This document is supposed to give you a short introduction to the project. \

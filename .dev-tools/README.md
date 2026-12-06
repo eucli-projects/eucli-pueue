@@ -1,8 +1,11 @@
-# eucli-pueue 开发工具说明
+> 归属：[仓库总入口](../README.md)
 
-`adapter.toml` 是 eucli-cf 的适配器清单（契约 4）：开分支时由 `launch/pueue.example.yml` 生成本分支专用的 `launch/pueue.local.yml`，开发时用 `pueued -c launch/pueue.local.yml`（客户端同理）启动。
+# .dev-tools：开发工具与分支适配器
 
-构建与测试直接使用 Cargo：
+本目录存放仓库级长期开发工具与分支适配器配置，与上游产品源码分离。
 
-- `cargo build --locked -p pueue --bins`
-- `cargo test --locked -p pueue-lib --lib`
+## 现有内容
+
+- `adapter.toml`（契约 4）：供 `eucli-cf` 在开分支时读取，按模板 `launch/pueue.example.yml` 渲染生成本分支专用的 `launch/pueue.local.yml`（不进 Git）。配置项语义与启动方式见 [launch/README.md](../launch/README.md)。
+
+<!-- edm-dep: .dev-tools/adapter.toml @ cd2ec2487981 -->
