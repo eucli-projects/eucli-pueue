@@ -10,7 +10,10 @@
 
 | 文档 | 干嘛的 | 什么时候必读 |
 | --- | --- | --- |
-| [文档总索引](docs/README.md) | 本 Fork 改动说明、本地构建测试、上游架构与交叉编译文档入口 | 首次接手、开发编译、了解架构或比对上游差异时 |
+| [本 Fork 改动说明](docs/fork.md) | 明确列出本仓库相对上游 `Nukesor/pueue` 的新增与清理范围 | 评估改动边界或准备挑拣合并上游更新前 |
+| [构建与测试](docs/development.md) | Rust Workspace 编译、测试与使用隔离配置启动的常用命令 | 本地编译、调试或验证代码改动时 |
+| [架构指南（上游）](docs/architecture.md) | `pueued` 守护进程主循环、消息处理、进程管理与共享状态设计 | 深入修改调度核心或理解上游架构前 |
+| [交叉编译（上游）](docs/cross-compilation.md) | 使用 `cross` 进行跨平台构建与测试的参考步骤 | 需要交叉编译非本机架构产物时 |
 | [启动配置 (`launch/`)](launch/README.md) | 同机多分支隔离运行配置（`pueue.example.yml` / `pueue.local.yml`） | 本机多分支或同时运行多份 `pueued` 实例时 |
 | [开发工具 (`.dev-tools/`)](.dev-tools/README.md) | 仓内分支适配器配置说明 | 调整开分支自动生成规则时 |
 | [`pueue/` 子包](pueue/README.md) | `pueue` / `pueued` 二进制包内部模块边界说明 | 改动 CLI 或守护进程源码前 |
