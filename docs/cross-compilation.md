@@ -1,4 +1,4 @@
-> 归属：[文档总索引](README.md)
+> 归属：[仓库总入口](../README.md)
 
 # Cross compilation
 
