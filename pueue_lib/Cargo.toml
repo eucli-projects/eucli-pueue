@@ -13,6 +13,9 @@ rust-version.workspace = true
 [badges]
 maintenance = { status = "actively-developed" }
 
+[lints]
+workspace = true
+
 [features]
 # Client needs the `network` or `network_blocking` feature to do anything.
 client = ["dep:color-eyre"]

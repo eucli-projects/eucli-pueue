@@ -48,6 +48,13 @@ tracing-subscriber = { version = "0.3", features = [
 ] }
 
 
+[workspace.lints.clippy]
+cognitive_complexity = "deny"
+complexity = { level = "deny", priority = -1 }
+dbg_macro = "deny"
+todo = "deny"
+unimplemented = "deny"
+
 [profile.release]
 codegen-units = 1
 lto = "thin"

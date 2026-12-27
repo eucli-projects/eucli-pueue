@@ -31,7 +31,7 @@ use crate::{PROTOCOL_VERSION, internal_prelude::*, message::*};
 ///
 /// // Connection settings and secret to connect to the daemon.
 /// let settings = ConnectionSettings::UnixSocket {
-///     path: PathBuf::from("/home/user/.local/share/pueue/pueue.socket"),
+///     path: PathBuf::from(std::env::var("PUEUE_SOCKET_PATH")?),
 /// };
 /// let secret = "My secret";
 ///
