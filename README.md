@@ -8,8 +8,8 @@
 
 ## 场景速查
 
-- **快速本地自检**：执行 `eucli-run verify-fast`（或 `go -C .dev-tools run ./cmd/run-actions --root .. verify-fast`，覆盖 Rust 格式/Clippy/单测与全套治理门禁）。
-- **离线全量验收**：执行 `eucli-run verify-all-local`（或由 `eucli-run verify-all` 经 `ci-route` 自动接管/触发云端 CI）。
+- **快速本地自检**：执行 `go -C .dev-tools run ./cmd/run-actions --root .. verify-fast`（覆盖 Rust 格式/Clippy/单测与全套治理门禁）。
+- **离线全量验收**：执行 `go -C .dev-tools run ./cmd/run-actions --root .. verify-all-local`（或通过 `verify-all` 经 `ci-route` 自动接管/触发云端 CI）。
 - **编译与全量 Rust 测试**：见 [eucli-run.json](eucli-run.json) 与 [docs/development.md](docs/development.md)。
 
 ## 完整总目录

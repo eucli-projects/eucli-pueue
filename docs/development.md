@@ -8,16 +8,16 @@
 
 ```powershell
 # 快速本地自检（全套静态治理 + Rust fmt/clippy + .dev-tools 单测 + Rust 单元测试）
-eucli-run verify-fast
+go -C .dev-tools run ./cmd/run-actions --root .. verify-fast
 
 # 离线本机全量验收（包含隔离探针、造数、可复现构建、基准与本仓占位检查）
-eucli-run verify-all-local
+go -C .dev-tools run ./cmd/run-actions --root .. verify-all-local
 
 # 重型验证（默认经 ci-route 路由至云端 GitHub Actions CI）
-eucli-run verify-all
+go -C .dev-tools run ./cmd/run-actions --root .. verify-all
 ```
 
-未安装 `eucli-run` 时，可直接运行 `go -C .dev-tools run ./cmd/run-actions --root .. <动作名>`。
+若本仓已注册到跨仓调度器 `eucli-run`，也可直接按仓库名触发上述 `eucli-run.json` 中的动作。
 
 ## 常用 Cargo 构建与测试命令
 
@@ -39,4 +39,4 @@ cargo test --locked --workspace
 ./target/debug/pueue -c launch/pueue.local.yml status
 ```
 
-<!-- edm-dep: Cargo.toml @ cf226480d058 -->
+<!-- edm-dep: Cargo.toml @ 76f12e7bcb75 -->
