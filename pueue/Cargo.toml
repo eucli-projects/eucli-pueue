@@ -13,6 +13,9 @@ rust-version.workspace = true
 [badges]
 maintenance = { status = "actively-developed" }
 
+[lints]
+workspace = true
+
 [[bench]]
 harness = false
 name = "save_compressed_state"
