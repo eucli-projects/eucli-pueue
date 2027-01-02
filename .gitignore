@@ -33,6 +33,7 @@ desktop.ini
 # Base & test-base temporary/local artifacts (eucli-repo-base / eucli-test-base)
 .tmp/
 .cache/
+.ci-logs/
 .env
 .env.local
 .env.*.local
